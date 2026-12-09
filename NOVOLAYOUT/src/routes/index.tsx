@@ -51,6 +51,10 @@ function Index() {
       />
       <Nav />
       <Hero />
+      <section id="chegada-dos-bovinos" className="mx-auto max-w-7xl px-6 py-16">
+        <h2 className="font-display text-3xl font-semibold tracking-tight">A chegada dos bovinos</h2>
+        <video className="mt-6 w-full rounded-3xl" aria-label="Filmagem da chegada dos bovinos da J&amp;D" controls playsInline preload="none" poster="/assets/chegada-bovinos.jpg" src="/assets/chegada-bovinos.mp4" width="1768" height="720"></video>
+      </section>
       <Marquee />
       <Metodo />
       <Frentes />

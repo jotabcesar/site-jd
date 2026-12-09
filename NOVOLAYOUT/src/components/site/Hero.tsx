@@ -120,9 +120,7 @@ export function Hero() {
             transition={{ delay: 0.9, duration: 1 }}
             className="mt-8 max-w-2xl text-lg leading-relaxed text-muted-foreground"
           >
-            A J&amp;D planeja, organiza e acompanha as etapas técnicas, sanitárias, documentais e
-            operacionais necessárias para transformar uma oportunidade comercial em uma operação
-            estruturada.
+            A J&amp;D agora também é exportadora de bovinos vivos. Nossa equipe veterinária acompanha os animais da propriedade ao embarque.
           </motion.p>
 
           <motion.div
