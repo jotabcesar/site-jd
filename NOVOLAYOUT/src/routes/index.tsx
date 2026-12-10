@@ -44,6 +44,7 @@ function Index() {
 
   return (
     <main className="relative">
+      <a href="/voce-sabia/" style={{"position": "fixed", "right": "16px", "bottom": "max(16px, env(safe-area-inset-bottom))", "zIndex": 110, "background": "#dcff73", "color": "#113725", "padding": "12px 18px", "borderRadius": "28px", "boxShadow": "0 3px 16px #1235", "fontWeight": 700}}>▶ Você sabia? Ver vídeo</a>
       <IntroVideo />
       <motion.div
         style={{ scaleX, transformOrigin: "left" }}
