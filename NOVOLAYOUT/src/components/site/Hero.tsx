@@ -141,6 +141,9 @@ export function Hero() {
             >
               Conheça o processo
             </Link>
+            <a href="/voce-sabia/" className="rounded-full border border-border px-8 py-4 text-sm font-semibold text-foreground backdrop-blur-xl transition-colors hover:bg-secondary">
+              Você sabia?
+            </a>
           </motion.div>
         </motion.div>
 
