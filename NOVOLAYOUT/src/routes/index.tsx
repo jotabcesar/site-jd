@@ -44,7 +44,6 @@ function Index() {
 
   return (
     <main className="relative">
-      <a href="/voce-sabia/" style={{"position": "fixed", "right": "16px", "bottom": "max(16px, env(safe-area-inset-bottom))", "zIndex": 110, "background": "#dcff73", "color": "#113725", "padding": "12px 18px", "borderRadius": "28px", "boxShadow": "0 3px 16px #1235", "fontWeight": 700}}>▶ Você sabia? Ver vídeo</a>
       <IntroVideo />
       <motion.div
         style={{ scaleX, transformOrigin: "left" }}
@@ -52,11 +51,6 @@ function Index() {
       />
       <Nav />
       <Hero />
-      <section id="chegada-dos-bovinos" className="mx-auto max-w-7xl px-6 py-16">
-        <h2 className="font-display text-3xl font-semibold tracking-tight">A chegada dos bovinos</h2>
-        <p><a href="/voce-sabia/"><u>Você sabia? Aprenda sobre bovinos</u></a></p>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,320px),1fr))",gap:"1.5rem"}}><figure><video className="mt-6 w-full rounded-3xl" aria-label="Filmagem da chegada dos bovinos da J&amp;D" controls playsInline preload="none" poster="/assets/chegada-bovinos.jpg" src="/assets/chegada-bovinos.mp4" width="1768" height="720"></video><figcaption>Primeira remessa ao Egito</figcaption></figure><figure><video className="mt-6 w-full rounded-3xl" aria-label="Recebimento complementar" controls playsInline preload="none" poster="/assets/recebimento-complementar.jpg" src="/assets/recebimento-complementar.mp4" width="1280" height="720"></video><figcaption>Recebimento complementar</figcaption></figure><figure><video className="mt-6 w-full rounded-3xl" aria-label="Entre a fazenda e o mar" controls playsInline preload="none" poster="/assets/entre-a-fazenda-e-o-mar.jpg" src="/assets/entre-a-fazenda-e-o-mar.mp4" width="1280" height="720"></video><figcaption>Entre a fazenda e o mar</figcaption></figure></div>
-      </section>
       <Marquee />
       <Metodo />
       <Frentes />
